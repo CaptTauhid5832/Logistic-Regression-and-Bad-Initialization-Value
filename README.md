@@ -57,4 +57,5 @@ even from a poor starting point. Sensible (small or random) initial weights also
 
 ## Author
 Capt L K Tauhidur Rahman
+
 Completed as part of a Deep Learning with PyTorch course lab.
